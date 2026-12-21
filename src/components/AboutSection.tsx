@@ -1,7 +1,6 @@
 import React from 'react';
 import { UserCheck, TrendingUp, ArrowRight, ShieldCheck, CheckCircle } from 'lucide-react';
 import { openWhatsApp, WHATSAPP_MESSAGES } from '../data/config';
-import specialistImg from '../assets/images/specialist_portrait_1790219448988.jpg';
 
 export const AboutSection: React.FC = () => {
   return (
@@ -14,33 +13,16 @@ export const AboutSection: React.FC = () => {
             {/* Left Column: Professional Photo with Fallback */}
             <div className="lg:col-span-5 flex justify-center">
               <div className="relative w-64 h-64 sm:w-72 sm:h-72 rounded-3xl overflow-hidden border-2 border-white/15 shadow-2xl bg-[#11114E] group">
-                <img
-                  src={specialistImg}
-                  alt="Especialista GMB·PRO"
-                  referrerPolicy="no-referrer"
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-                  onError={(e) => {
-                    // Fallback in case of asset loading failure
-                    e.currentTarget.style.display = 'none';
-                    const parent = e.currentTarget.parentElement;
-                    if (parent) {
-                      const fallback = document.createElement('div');
-                      fallback.className = 'w-full h-full flex flex-col items-center justify-center p-6 text-center bg-gradient-to-br from-[#11114E] to-[#1D1D68] text-white';
-                      fallback.innerHTML = `
-                        <div class="w-16 h-16 rounded-2xl bg-[#4F6BFF]/20 text-[#4F6BFF] flex items-center justify-center mb-3">
-                          <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path></svg>
-                        </div>
-                        <span class="text-sm font-bold">Especialista GMB·PRO</span>
-                        <span class="text-xs text-[#B8B9D6] mt-1">Google Perfil da Empresa</span>
-                      `;
-                      parent.appendChild(fallback);
-                    }
-                  }}
-                />
+                <div className="w-full h-full flex flex-col items-center justify-center p-6 text-center bg-gradient-to-br from-[#11114E] to-[#1D1D68] text-white">
+                    <div className="w-20 h-20 rounded-2xl bg-gradient-to-br from-[#4F6BFF] to-[#1D1D68] border border-white/15 flex items-center justify-center font-black text-3xl shadow-lg mb-4">G</div>
+                    <span className="text-lg font-extrabold">GMB<span className="text-[#4F6BFF]">·</span>PRO</span>
+                    <span className="text-xs text-[#B8B9D6] mt-1">Especialista em Google Perfil da Empresa</span>
+                    <span className="text-xs text-[#35D39A] font-semibold mt-3">@adrielqueirozmarketing</span>
+                  </div>
 
                 {/* Floating pill badge */}
                 <div className="absolute bottom-3 left-3 right-3 bg-[#11114E]/90 backdrop-blur-md border border-white/10 rounded-xl p-2.5 text-center text-xs">
-                  <div className="font-extrabold text-white">+100 empresas otimizadas</div>
+                  <div className="font-extrabold text-white">+150 otimizações e ajustes</div>
                   <div className="text-[11px] text-[#35D39A]">Atendimento Especializado</div>
                 </div>
               </div>
@@ -71,7 +53,7 @@ export const AboutSection: React.FC = () => {
               <div className="pt-2 flex flex-wrap items-center gap-4 text-xs sm:text-sm text-white font-semibold">
                 <span className="flex items-center gap-2">
                   <CheckCircle className="w-4 h-4 text-[#35D39A]" />
-                  Mais de 100 empresas otimizadas
+                  Mais de 150 otimizações e ajustes realizados
                 </span>
                 <span className="text-white/20">·</span>
                 <span className="flex items-center gap-2">

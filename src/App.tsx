@@ -7,9 +7,8 @@ import { GoogleVsSocial } from './components/GoogleVsSocial';
 import { ProfileSection } from './components/ProfileSection';
 import { MethodSection } from './components/MethodSection';
 import { OptimizationChecklist } from './components/OptimizationChecklist';
-import { MetricsDashboard } from './components/MetricsDashboard';
-import { ProofSection } from './components/ProofSection';
 import { AuthoritySection } from './components/AuthoritySection';
+import { ProofSection } from './components/ProofSection';
 import { DifferentiationSection } from './components/DifferentiationSection';
 import { TimelineSection } from './components/TimelineSection';
 import { PricingSection } from './components/PricingSection';
@@ -48,22 +47,19 @@ export default function App() {
         {/* 8. 16-Point Optimization Checklist */}
         <OptimizationChecklist />
 
-        {/* 9. Metrics Dashboard (with demonstrative disclosure) */}
-        <MetricsDashboard />
-
-        {/* 10. Real Proofs & Lightbox Gallery */}
-        <ProofSection />
-
         {/* 11. Specialization & Authority */}
         <AuthoritySection />
+
+        {/* Social proof from official Google insights (anonymized) */}
+        <ProofSection />
 
         {/* 12. Generalist Agency vs GMB·PRO Specialist */}
         <DifferentiationSection />
 
-        {/* 13. Timeline & Expectations (1 month vs 3 months) */}
+        {/* Timeline & Expectations */}
         <TimelineSection />
 
-        {/* 14. Offer & Pricing (R$ 490 vs R$ 1.200) */}
+        {/* Offer & Pricing (otimização única) */}
         <PricingSection />
 
         {/* 15. Value & ROI Calculator */}

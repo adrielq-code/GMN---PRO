@@ -40,7 +40,7 @@ export const AuthoritySection: React.FC = () => {
             <div className="p-8 rounded-3xl bg-[#1D1D68] border border-[#4F6BFF]/30 shadow-2xl relative overflow-hidden group">
               <div className="absolute top-0 right-0 w-32 h-32 bg-[#4F6BFF]/10 rounded-full blur-2xl pointer-events-none" />
               <div className="text-5xl sm:text-6xl lg:text-7xl font-black text-white tracking-tighter tabular-nums">
-                +100
+                +150
               </div>
               <div className="text-lg sm:text-xl font-bold text-[#35D39A] mt-2">
                 empresas otimizadas

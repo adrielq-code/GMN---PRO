@@ -3,7 +3,7 @@
  * Edite o número do WhatsApp abaixo quando estiver pronto para colocar em produção.
  * Formato internacional sem símbolos, ex: "5511999998888" (Brasil: 55 + DDD + Número)
  */
-export const WHATSAPP_NUMBER: string = "";
+export const WHATSAPP_NUMBER: string = "5581989506387";
 
 /**
  * Função utilitária para abrir o WhatsApp com mensagem personalizada
@@ -28,106 +28,13 @@ export function openWhatsApp(message: string) {
  */
 export const WHATSAPP_MESSAGES = {
   hero: "Olá! Vi a GMB·PRO e quero entender como melhorar a presença da minha empresa no Google.",
-  plano1: "Olá! Tenho interesse no plano de 1 mês da GMB·PRO e quero saber como começar.",
-  plano3: "Olá! Tenho interesse no acompanhamento de 3 meses da GMB·PRO e quero saber como funciona.",
+  otimizacao: "Olá! Tenho interesse na otimização completa do Google Perfil da Empresa (R$ 489 à vista ou 10x de R$ 60,53) e quero saber como começar.",
   finalCta: "Olá! Quero falar com um especialista sobre o Google Perfil da minha empresa.",
   header: "Olá! Gostaria de conversar com um especialista da GMB·PRO sobre o perfil da minha empresa no Google.",
   specialist: "Olá! Gostaria de falar diretamente com o especialista sobre o Google Perfil da minha empresa.",
   customSearch: (query: string) => `Olá! Vi a GMB·PRO e gostaria de saber como colocar minha empresa nas buscas por "${query}".`,
   calculator: (ticket: number, clients: number, total: number) => 
     `Olá! Fiz a simulação na GMB·PRO com ticket médio de R$ ${ticket} e ${clients} novos clientes (potencial de R$ ${total}) e quero otimizar meu perfil.`,
-};
-
-/**
- * Estrutura de imagens de provas reais
- * Substitua facilmente os caminhos abaixo pelos seus prints reais do Perfil da Empresa
- */
-export interface ProofItem {
-  id: string;
-  title: string;
-  category: string;
-  period: string;
-  description: string;
-  image?: string;
-  metrics: {
-    views?: string;
-    calls?: string;
-    routes?: string;
-    clicks?: string;
-  };
-}
-
-export const PROOF_ITEMS: ProofItem[] = [
-  {
-    id: "prova-01",
-    title: "Evolução do Perfil da Empresa",
-    category: "Visibilidade Local",
-    period: "Acompanhamento 90 dias",
-    description: "Estruturação completa de categorias, atributos de atendimento e catálogo de serviços resultando em crescimento expressivo nas pesquisas de descoberta direta.",
-    image: "", // Insira o caminho da sua imagem real aqui ex: "/images/prova-01.jpg"
-    metrics: {
-      views: "+184%",
-      calls: "+62%",
-      routes: "+95%",
-    },
-  },
-  {
-    id: "prova-02",
-    title: "Análise de Desempenho e Ligações",
-    category: "Conversão Direta",
-    period: "Otimização Inicial 30 dias",
-    description: "Alinhamento do horário de pico, descrição estratégica e palavras-chave de intenção local gerando chamadas qualificadas no horário comercial.",
-    image: "",
-    metrics: {
-      views: "+120%",
-      calls: "+88%",
-      clicks: "+45%",
-    },
-  },
-  {
-    id: "prova-03",
-    title: "Solicitações de Rotas e Visitas",
-    category: "Negócio Físico",
-    period: "Acompanhamento Contínuo",
-    description: "Área de cobertura definida estrategicamente e fotos profissionais com geolocalização correta impulsionando clientes presenciais.",
-    image: "",
-    metrics: {
-      views: "+210%",
-      routes: "+140%",
-      calls: "+75%",
-    },
-  },
-  {
-    id: "prova-04",
-    title: "Estratégia de Avaliações e Confiança",
-    category: "Reputação e Decisão",
-    period: "Acompanhamento 60 dias",
-    description: "Implementação de processo ético e recorrente de solicitação de feedback com respostas padronizadas e palavras-chave locais.",
-    image: "",
-    metrics: {
-      views: "+165%",
-      calls: "+92%",
-      routes: "+110%",
-    },
-  },
-];
-
-/**
- * Dados de métricas demonstrativas para o dashboard
- * NOTA DE CONFORMIDADE: Todos os números e gráficos são identificados no componente como demonstrativos.
- */
-export const DEMO_METRICS = {
-  monthlyViews: "18.420",
-  monthlyCalls: "342",
-  monthlyRoutes: "518",
-  monthlyWebsiteClicks: "890",
-  totalInteractions: "1.750",
-  chartTrend: [
-    { month: "Sem 1", views: 2400, calls: 32, routes: 45, clicks: 80 },
-    { month: "Sem 2", views: 3100, calls: 48, routes: 68, clicks: 120 },
-    { month: "Sem 3", views: 4200, calls: 74, routes: 105, clicks: 190 },
-    { month: "Sem 4", views: 5800, calls: 110, routes: 160, clicks: 280 },
-  ],
 };
 
 /**
@@ -169,12 +76,12 @@ export const FAQ_ITEMS = [
     answer: "Não. Nenhum profissional sério pode garantir uma posição específica no Google, pois as diretrizes do próprio Google proíbem essa promessa. O objetivo da GMB·PRO é melhorar a estrutura, relevância e aproveitamento do perfil seguindo as melhores práticas e diretrizes oficiais.",
   },
   {
-    question: "Posso contratar apenas 1 mês?",
-    answer: "Sim. Existe uma opção de 1 mês focada principalmente na estruturação e otimização inicial, entregando um diagnóstico detalhado, correções profundas e relatório ao final.",
+    question: "É mensalidade ou pagamento único?",
+    answer: "Pagamento único. A otimização completa custa R$ 489 à vista (com desconto) ou em 10x de R$ 60,53 no cartão, sem mensalidade e sem contrato de acompanhamento.",
   },
   {
-    question: "E depois dos 3 meses?",
-    answer: "É possível avaliar a evolução do perfil e definir os próximos passos de acordo com a necessidade do negócio, renovando o acompanhamento ou mantendo a estrutura otimizada.",
+    question: "O que está incluído na otimização?",
+    answer: "Diagnóstico do perfil, categorias, informações e horários, descrição estratégica com SEO local, serviços cadastrados, organização das fotos, canais de contato e relatório do que foi ajustado.",
   },
   {
     question: "Serve para qualquer empresa?",

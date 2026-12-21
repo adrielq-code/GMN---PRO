@@ -51,16 +51,10 @@ export const Footer: React.FC = () => {
               O que fazemos
             </button>
             <button
-              onClick={() => scrollTo('#resultados')}
+              onClick={() => scrollTo('#investimento')}
               className="hover:text-white transition-colors cursor-pointer"
             >
-              Resultados
-            </button>
-            <button
-              onClick={() => scrollTo('#planos')}
-              className="hover:text-white transition-colors cursor-pointer"
-            >
-              Planos
+              Investimento
             </button>
             <button
               onClick={() => scrollTo('#faq')}
@@ -75,6 +69,14 @@ export const Footer: React.FC = () => {
               <span>WhatsApp</span>
               <ArrowUpRight className="w-3.5 h-3.5" />
             </button>
+            <a
+              href="https://instagram.com/adrielqueirozmarketing"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-white transition-colors"
+            >
+              @adrielqueirozmarketing
+            </a>
           </nav>
         </div>
 
